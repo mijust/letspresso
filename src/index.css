@@ -1,0 +1,44 @@
+:root {
+  --primary-brown: #38220f;
+  --primary-beige: #f5f5dc;
+  --accent-orange: #e67e22;
+
+  --background-color: var(--primary-beige);
+  --text-color: var(--primary-brown);
+  --link-color: var(--accent-orange);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-color: #121212;
+    --text-color: var(--primary-beige);
+    --link-color: var(--accent-orange);
+  }
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+button {
+  background-color: var(--accent-orange);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}

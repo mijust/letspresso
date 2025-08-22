@@ -1,0 +1,32 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+nav {
+  background-color: var(--primary-brown);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 0;
+}
+
+nav a {
+  color: var(--primary-beige);
+  font-weight: bold;
+}
+
+nav a:hover, nav a.active {
+  color: var(--accent-orange);
+}
+
+main {
+  padding: 1rem;
+}
